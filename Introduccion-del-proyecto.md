@@ -1,13 +1,18 @@
-BIENVENIDO AL WIKI DE MAGNET-ROBOTS!
+# BIENVENIDO AL WIKI DE MAGNET-ROBOTS!
+
 Somos un equipo de 3 estudiantes de la Tomas C. Ongay en Bayamon Puerto Rico. Este quipo se compone de:
 
-Daniel Roman Rodriguez - con 17 años
-Luis Rios Sato - con 17 años
-Victor Jaced Davis - con 16 años
-Nosotros estaremos compitiendo en Wrold Robot Olympiad en la categoria de Futuros Ingenieros.
+### Daniel Roman Rodriguez - con 17 años
+### Luis Rios Sato - con 17 años
+### Victor Jaced Davis - con 16 años
+### Nosotros estaremos compitiendo en Wrold Robot Olympiad en la categoria de Futuros Ingenieros.
 
-DE QUE TRATA ESTA CATEGORIA?
-image
+***
+
+# DE QUE TRATA ESTA CATEGORIA?
+
+![image](https://github.com/user-attachments/assets/966107c3-231e-46d2-bc14-70191379d4fa)
+
 
 Esta es la pista de esta categoria en 2024, en esta pista hay 2 modos esta el modo libre y el modo con obstáculo. En el modo libre solo el robot tendra que dar 3 vueltas y parar despues de completar las 3 vueltas. En el modo obstáculo el robot tiene que dar 3 vueltas miestra esquiva los obstáculos y luego de dar 3 vueltas tendra que estacionarce en paralelo.
 
