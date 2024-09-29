@@ -5,7 +5,8 @@ Somos un equipo de 3 estudiantes de la Tomas C. Ongay en Bayamon Puerto Rico. Es
 ### Daniel Roman Rodriguez - con 17 años
 ### Luis Rios Sato - con 17 años
 ### Victor Jaced Davis - con 16 años
-### Nosotros estaremos compitiendo en Wrold Robot Olympiad en la categoria de Futuros Ingenieros.
+
+Nosotros estaremos compitiendo en Wrold Robot Olympiad en la categoria de Futuros Ingenieros.
 
 ***
 
